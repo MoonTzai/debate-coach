@@ -35,3 +35,7 @@ dist/
 WindowsApp/generated/
 *.smoke.txt
 *.ui-smoke.txt
+
+# ===== 本地 AI 工具配置（禁止入库）=====
+.claude/
+CLAUDE.md
